@@ -3,7 +3,6 @@
 Systems-oriented software engineer focused on **Linux userspace**, **embedded systems**, and **developer tooling** with a Rust-first approach.
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gokulkrishnaks/)  
-📍 Bengaluru, India  
 🛠️ Primary interests: Embedded Linux, CLI & Dev Tools, Rust, System Reliability
 
 ---
